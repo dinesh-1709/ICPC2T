@@ -50,7 +50,7 @@ export default function Registration() {
             <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} custom={1} variants={fadeUp} className="card overflow-hidden">
               <div className="px-6 py-4 border-b border-gray-100">
                 <h2 className="font-bold text-gray-900 text-lg">Registration Fees</h2>
-                <p className="text-gray-500 text-sm mt-0.5">All fees include 18% GST</p>
+                <p className="text-gray-500 text-sm mt-0.5">All fees exclude 18% GST</p>
               </div>
               <div className="overflow-x-auto">
                 <table className="data-table">
