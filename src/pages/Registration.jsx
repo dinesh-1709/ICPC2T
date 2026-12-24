@@ -8,9 +8,9 @@ const fadeUp = {
 };
 
 const feeData = [
-  { category: 'Student / Research Scholar', ieeeINR: '₹8,000', ieeeUSD: '$250', nonIeeeINR: '₹9,000', nonIeeeUSD: '$300' },
-  { category: 'Academician',                 ieeeINR: '₹9,000', ieeeUSD: '$250', nonIeeeINR: '₹10,000', nonIeeeUSD: '$300' },
-  { category: 'Industry Professional',       ieeeINR: '₹10,000', ieeeUSD: '$350', nonIeeeINR: '₹11,000', nonIeeeUSD: '$400' },
+  { category: 'Student / Research Scholar', ieeeINR: '₹9,440', ieeeUSD: '$250', nonIeeeINR: '₹10,620', nonIeeeUSD: '$300' },
+  { category: 'Academician',                 ieeeINR: '₹10,620', ieeeUSD: '$250', nonIeeeINR: '₹11,800', nonIeeeUSD: '$300' },
+  { category: 'Industry Professional',       ieeeINR: '₹11,800', ieeeUSD: '$350', nonIeeeINR: '₹12,980', nonIeeeUSD: '$400' },
 ];
 
 
@@ -50,7 +50,7 @@ export default function Registration() {
             <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} custom={1} variants={fadeUp} className="card overflow-hidden">
               <div className="px-6 py-4 border-b border-gray-100">
                 <h2 className="font-bold text-gray-900 text-lg">Registration Fees</h2>
-                <p className="text-gray-500 text-sm mt-0.5">All fees exclude 18% GST</p>
+                <p className="text-gray-500 text-sm mt-0.5">All fees including 18% GST</p>
               </div>
               <div className="overflow-x-auto">
                 <table className="data-table">
@@ -82,7 +82,7 @@ export default function Registration() {
               </div>
               <div className="px-6 py-4 bg-amber-50 border-t border-amber-100 text-xs text-amber-800 space-y-1">
                 <p className="font-semibold">** Foreign participants (outside India) should pay in USD.</p>
-                <p>Mode of Payment: Online transaction to the account of Director, NIT Raipur.</p>
+                <p>Mode of Payment: Account details will be shared shortly.</p>
               </div>
             </motion.div>
 
