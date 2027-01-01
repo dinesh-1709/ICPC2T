@@ -8,9 +8,9 @@ const fadeUp = {
 };
 
 const feeData = [
-  { category: 'Student / Research Scholar', ieeeINR: '₹9,440', ieeeUSD: '$250', nonIeeeINR: '₹10,620', nonIeeeUSD: '$300' },
-  { category: 'Academician',                 ieeeINR: '₹10,620', ieeeUSD: '$250', nonIeeeINR: '₹11,800', nonIeeeUSD: '$300' },
-  { category: 'Industry Professional',       ieeeINR: '₹11,800', ieeeUSD: '$350', nonIeeeINR: '₹12,980', nonIeeeUSD: '$400' },
+  { category: 'Student / Research Scholar', ieeeINR: '₹9,440', ieeeUSD: '$295', nonIeeeINR: '₹10,620', nonIeeeUSD: '$354' },
+  { category: 'Academician',                 ieeeINR: '₹10,620', ieeeUSD: '$295', nonIeeeINR: '₹11,800', nonIeeeUSD: '$354' },
+  { category: 'Industry Professional',       ieeeINR: '₹11,800', ieeeUSD: '$413', nonIeeeINR: '₹12,980', nonIeeeUSD: '$472' },
 ];
 
 
